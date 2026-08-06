@@ -1,0 +1,197 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* LIGHT THEME */
+:root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --primary: #2563eb;
+    --input-bg: #f0f0f0;
+}
+
+/* DARK THEME */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #0b1220;
+        --card: #020617;
+        --text: #e5e7eb;
+        --muted: #94a3b8;
+        --primary: #60a5fa;
+        --input-bg: #1e293b;
+    }
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text);
+}
+
+.container {
+    width: 360px;
+    text-align: center;
+}
+
+/* LOGO */
+.site-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 22px;
+}
+
+.site-logo h1 {
+    margin-left: 12px;
+    font-size: 30px;
+    color: var(--text);
+}
+
+.site-logo h1 span {
+    color: var(--primary);
+}
+
+/* PLANET */
+.planet-logo {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #2f80ff, #38bdf8);
+    border-radius: 50%;
+    position: relative;
+}
+
+/* ORBIT */
+.orbit {
+    position: absolute;
+    width: 65px;
+    height: 20px;
+    border: 2px solid rgba(120,180,255,0.6);
+    border-radius: 50%;
+    top: 10px;
+    left: -12px;
+    transform: rotate(-18deg);
+}
+
+/* SHOOTING STAR (main one) */
+.shooting-star {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    top: 63%;
+    left: 115%;
+    transform: translate(-50%, -50%) rotate(10deg);
+    z-index: 5;
+}
+
+.shooting-star::before {
+    content: "✦";
+    font-size: 10px;
+    color: #fff;
+    text-shadow:
+        0 0 3px #f87171,
+        0 0 6px #fbbf24,
+        0 0 9px #34d399,
+        0 0 12px #3b82f6,
+        0 0 15px #a78bfa;
+    position: absolute;
+    top: -4px;
+    left: -4px;
+}
+
+/* ❌ REMOVED rainbow trail completely */
+.shooting-star::after {
+    display: none;
+}
+
+/* ⭐ EXTRA XEROX ✦ STARS ON PLANET */
+.planet-logo::before,
+.planet-logo::after {
+    content: "✦";
+    position: absolute;
+    font-size: 9px;
+    color: #fff;
+    text-shadow:
+        0 0 3px #f87171,
+        0 0 6px #fbbf24,
+        0 0 9px #34d399,
+        0 0 12px #3b82f6,
+        0 0 15px #a78bfa;
+    z-index: 4;
+}
+
+/* random placements */
+.planet-logo::before {
+    top: 20%;
+    left: 28%;
+}
+
+.planet-logo::after {
+    top: 62%;
+    left: 55%;
+}
+
+/* FORM */
+.form-box {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid var(--muted);
+    background: var(--input-bg);
+    color: var(--text);
+}
+
+input::placeholder {
+    color: var(--muted);
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.switch {
+    margin-top: 15px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.switch span {
+    color: var(--primary);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.error {
+    color: #ef4444;
+    font-size: 14px;
+}
+
+.info {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.hidden {
+    display: none;
+}

@@ -1,0 +1,127 @@
+event.css before changing 
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* 🌞 LIGHT THEME */
+:root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+}
+
+/* 🌙 DARK THEME */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #0b1220;
+        --card: #020617;
+        --text: #e5e7eb;
+    }
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+/* CATEGORY HEADING */
+.category-header {
+    padding: 25px;
+    text-align: center;
+}
+
+.category-header h1 {
+    font-size: 28px;
+    color: black; /* always readable */
+}
+
+/* EVENTS GRID */
+.events-container {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* EVENT CARD (updated to match the image style) */
+.event-card {
+    background: var(--card);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 120px; /* same height as dashboard boxes */
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Event name section */
+.event-card h3 {
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--text);
+    text-align: center;
+    margin: 0;
+    padding: 20px 10px 10px; /* space from top */
+    flex-grow: 1; /* takes remaining space */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Event description bar at bottom */
+.event-card p {
+    font-size: 12px;
+    color: #fff;
+    background: rgba(0,0,0,0.6); /* dark bottom bar */
+    text-align: center;
+    margin: 0;
+    padding: 8px 10px;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* CATEGORY COLORS (used for header background) */
+.cultural { background: #ffe4e1; }
+.technical { background: #e0f7fa; }
+.non-technical { background: #f3e5f5; }
+.sports { background: #fff9c4; }
+.arts { background: #fce4ec; }
+.music { background: #e1f5fe; }
+.workshops { background: #f3e5f5; }
+.others { background: #fff3e0; }
+
+/* Changes  maade by bhuvana */
+.event-card {
+    height: auto;        /* allow card to grow */
+    overflow: visible;   /* prevent content cut */
+}
+
+.event-card button {
+    margin-top: 10px;
+}
+.register-btn {
+    margin-top: 12px;
+    padding: 10px 18px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.register-btn:hover {
+    background-color: #1e4ed8;
+}

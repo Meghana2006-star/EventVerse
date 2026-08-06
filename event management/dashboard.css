@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* THEMES */
+body.dark {
+    background: #0b1220;
+    color: #e5e7eb;
+}
+
+body.light {
+    background: #f8fafc;
+    color: #020617;
+}
+
+/* ✅ HORIZONTAL HEADER */
+.top-header {
+    width: 100%;
+    height: 70px;
+    background: #020617;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+body.light .top-header {
+    background: #ffffff;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.logo span {
+    color: #60a5fa;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+#themeToggle {
+    border: none;
+    padding: 8px 12px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+}
+
+.profile-icon {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* CATEGORIES (UNCHANGED) */
+.categories {
+    padding: 32px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+}
+
+.category-card {
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+.category-card img {
+    width: 100%;
+    height: 65%;
+    object-fit: cover;
+}
+
+.category-card h2 {
+    padding: 14px 0;
+    text-align: center;
+    color: black;
+}
+
+/* COLORS */
+.cultural { background:#ffe4e1; }
+.technical { background:#e0f7fa; }
+.non-technical { background:#f3e5f5; }
+.sports { background:#fff9c4; }
+.arts { background:#fce4ec; }
+.music { background:#e1f5fe; }
+.workshops { background:#f3e5f5; }
+.others { background:#fff3e0; }
+/* ===== LOGIN PAGE LOGO (REUSED IN DASHBOARD) ===== */
+
+.site-logo {
+    display: flex;
+    align-items: center;
+}
+
+.site-logo h1 {
+    margin-left: 12px;
+    font-size: 24px; /* slightly smaller to fit header */
+    color: var(--text);
+}
+
+.site-logo h1 span {
+    color: var(--primary);
+}
+
+/* PLANET */
+.planet-logo {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, #2f80ff, #38bdf8);
+    border-radius: 50%;
+    position: relative;
+}
+
+/* ORBIT */
+.orbit {
+    position: absolute;
+    width: 58px;
+    height: 18px;
+    border: 2px solid rgba(120,180,255,0.6);
+    border-radius: 50%;
+    top: 9px;
+    left: -11px;
+    transform: rotate(-18deg);
+}
+
+/* SHOOTING STAR */
+.shooting-star {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    top: 63%;
+    left: 115%;
+    transform: translate(-50%, -50%) rotate(10deg);
+    z-index: 5;
+}
+
+.shooting-star::before {
+    content: "✦";
+    font-size: 10px;
+    color: #fff;
+    text-shadow:
+        0 0 3px #f87171,
+        0 0 6px #fbbf24,
+        0 0 9px #34d399,
+        0 0 12px #3b82f6,
+        0 0 15px #a78bfa;
+    position: absolute;
+    top: -4px;
+    left: -4px;
+}
+
+/* EXTRA STARS */
+.planet-logo::before,
+.planet-logo::after {
+    content: "✦";
+    position: absolute;
+    font-size: 9px;
+    color: #fff;
+    text-shadow:
+        0 0 3px #f87171,
+        0 0 6px #fbbf24,
+        0 0 9px #34d399,
+        0 0 12px #3b82f6,
+        0 0 15px #a78bfa;
+    z-index: 4;
+}
+
+.planet-logo::before {
+    top: 20%;
+    left: 28%;
+}
+
+.planet-logo::after {
+    top: 62%;
+    left: 55%;
+}
+/* PROFILE DROPDOWN */
+.profile-container {
+    position: relative;
+}
+
+.profile-menu {
+    position: absolute;
+    right: 0;
+    top: 40px;
+    background: #1e1e1e;
+    border-radius: 10px;
+    overflow: hidden;
+    display: none;
+    min-width: 120px;
+}
+
+.profile-menu div {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.profile-menu div:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+/* ADMIN PANEL */
+.admin-panel {
+    display: none;
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 16px;
+    width: 280px;
+    margin: 20px auto;
+}
+
+.admin-panel input,
+.admin-panel textarea,
+.admin-panel select {
+    width: 100%;
+    margin: 8px 0;
+    padding: 8px;
+    border-radius: 10px;
+    border: none;
+}
+
+.admin-panel button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 12px;
+}
