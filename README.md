@@ -1,14 +1,14 @@
-# 🎉 EventVerse - College Event Management System
+#  EventVerse - College Event Management System
 
-## 📌 Project Overview
+##  Project Overview
 
 EventVerse is a full-stack web application developed to simplify college event management. It enables administrators to create and manage events while allowing students to register, explore upcoming events, and mark attendance using QR codes.
 
 ---
 
-## 🚀 Features
+##  Features
 
-### 👨‍💼 Admin
+### Admin
 - Login authentication
 - Create new events
 - Update event details
@@ -16,7 +16,7 @@ EventVerse is a full-stack web application developed to simplify college event m
 - View registered students
 - Generate QR codes for attendance
 
-### 👨‍🎓 Student
+### Student
 - Register/Login
 - Browse upcoming events
 - Register for events
@@ -26,7 +26,7 @@ EventVerse is a full-stack web application developed to simplify college event m
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 
 ### Frontend
 - HTML
@@ -49,17 +49,8 @@ EventVerse is a full-stack web application developed to simplify college event m
 
 ---
 
-## 📂 Project Structure
 
-EventVerse/
-│
-├── event management/        # Frontend
-│
-└── eventclub-backend/       # Spring Boot Backend
-
----
-
-## ⚙️ How to Run the Frontend
+##  How to Run the Frontend
 
 1. Open the **event management** folder.
 2. Open `index.html` in your browser.
@@ -67,7 +58,7 @@ EventVerse/
 
 ---
 
-## ⚙️ How to Run the Backend
+##  How to Run the Backend
 
 1. Open **eventclub-backend** in IntelliJ IDEA.
 2. Configure MySQL.
@@ -76,31 +67,7 @@ EventVerse/
 
 ---
 
-## 📷 Screenshots
-
-### Home Page
-
-(Add Screenshot Here)
-
-### Events Page
-
-(Add Screenshot Here)
-
-### Dashboard
-
-(Add Screenshot Here)
-
-### Registration Page
-
-(Add Screenshot Here)
-
-### QR Attendance
-
-(Add Screenshot Here)
-
----
-
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 - Email notifications
 - Payment gateway integration
@@ -110,7 +77,7 @@ EventVerse/
 
 ---
 
-## 👩‍💻 Developer
+## Developer
 
 **Patoju Mahima Meghana**
 
